@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.log
+gpui-kit.d.ts
+herdr.d.ts
+jsconfig.json
+*.bak
+.env*
+auth.json
+settings.json
+shared.json
+view.json
+window.json
+layouts/
+data/
