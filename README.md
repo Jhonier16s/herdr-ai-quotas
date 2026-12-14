@@ -1,10 +1,11 @@
-# AI Quotas for Herdr
+# Herdr AI Quotas — Codex & Antigravity usage sidebar for Windows
 
-See what’s left before you start your next task. **AI Quotas** is a native
-[Herdr App](https://herdr.dev/) sidebar mod for Codex and Antigravity usage,
-with remaining percentages and reset countdowns at a glance.
+**Herdr AI Quotas** is an open-source mod for the
+[Herdr desktop app](https://herdr.dev/). See how much of your Codex 5-hour and
+weekly quotas remains, when each limit resets, and the usage windows reported
+by Antigravity, all in your existing sidebar.
 
-[Download the latest release][release] · [Installation](#install) · [How it works](#how-it-works)
+[Download the latest release][release] · [Install](#install) · [Install with an agent](#install-with-an-agent) · [FAQ](#faq)
 
 | Dark | Light |
 | :---: | :---: |
@@ -15,6 +16,21 @@ with remaining percentages and reset countdowns at a glance.
 ## Install
 
 Tested on **Windows** with Herdr App **0.1.21** and Codex CLI **0.177.4**.
+
+### Install with an agent
+
+Paste this into your coding agent, or follow the manual steps below:
+
+```text
+Read Herdr App's local AGENTS.md and review the README and mod files at
+https://github.com/Jhonier16s/herdr-ai-quotas before installing. Install the
+latest release into my Herdr App home, then add the panel to a copy of my
+active layout. Preserve my original layout and any existing mod files.
+Check which provider CLIs are installed, don't read or export credentials,
+and run herdr-app check. Tell me which providers still need setup.
+```
+
+### Manual installation
 
 1. Download `herdr-ai-quotas.zip` from [Releases][release]. Extract it and copy
    `mods/ai-quotas` into your Herdr App home (`%USERPROFILE%\.config\herdr-app`
@@ -85,6 +101,30 @@ The mod stores normalized percentages, reset times and status codes in Herdr’s
 local storage. It does not collect or store credentials, account IDs, raw
 responses or telemetry. To uninstall, switch to your original layout before
 removing the cloned layout and mod folder.
+
+## FAQ
+
+### How do I see my Codex 5-hour and weekly limits in Herdr?
+
+Install the mod and sign into ChatGPT with `codex login`. The **OpenAI**
+section shows the remaining percentage and reset countdown for each
+supported window that Codex reports.
+
+### Do I need an API key?
+
+No. Codex uses your existing ChatGPT sign-in through the Codex CLI.
+Antigravity uses your existing `agy login` session. The mod does not ask
+you to paste or export a token.
+
+### Can I use just Codex or just Antigravity?
+
+Yes. Set up whichever CLI you use. The other section stays visible and shows
+its own unavailable or sign-in message; it does not block the working provider.
+
+### Is this for Herdr App or Herdr TUI?
+
+This is a mod for **Herdr App**, the desktop application. It is not a
+Herdr TUI plugin. Windows is the tested platform.
 
 ## Development
 
